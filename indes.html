@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MyTo-Do App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+<div class="todo-container">
+  <div class="top-bar">
+    <h2>📝 Tasks</h2>
+    <button id="themeToggle">🌙</button>
+  </div>
+  <p class="subtitle">Stay productive, stay focused</p>
+
+  <div class="input-box">
+    <input type="text" id="taskInput" placeholder="Add a task">
+    <select id="priority">
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+  </div>
+
+  <ul id="taskList"></ul>
+
+  <!-- Mobile Bottom Bar -->
+  <div class="bottom-bar">
+    <button id="addBtn">➕ Add</button>
+    <button id="clearAll">🗑 Clear</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
